@@ -3,7 +3,7 @@
 /**
 * Author: Jasmine Zhang
 * Assignment: Student's Choice
-* Date due: 12/14/2026, 2:00PM
+* Date due: Crayon Shin-chan: Adult Empire Clash
 * I pledge that I have completed this assignment without
 * collaborating with anyone else, in conformance with the
 * NYU School of Engineering Policies and Procedures on

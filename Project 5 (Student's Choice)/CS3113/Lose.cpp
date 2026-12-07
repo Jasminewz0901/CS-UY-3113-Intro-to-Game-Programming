@@ -3,7 +3,7 @@
 
 /**
 * Author: Jasmine Zhang
-* Assignment: Student's Choice
+* Assignment: Crayon Shin-chan: Adult Empire Clash
 * Date due: 12/14/2026, 2:00PM
 * I pledge that I have completed this assignment without
 * collaborating with anyone else, in conformance with the

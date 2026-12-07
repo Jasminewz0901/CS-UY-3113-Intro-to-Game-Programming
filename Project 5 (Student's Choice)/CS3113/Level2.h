@@ -116,4 +116,4 @@ public:
     }
 };
 
-#endif
+#endif // LEVEL2_H

@@ -1151,6 +1151,14 @@ void Level2::renderHidingBar() {
     );
 }
 
+void Level2::renderObjectiveHUD() {
+    const char *objective = "Find the exit. Press SPACE to hide safely for 3 seconds.";
+
+    DrawRectangle(10, 385, 530, 55, DARKGRAY);
+    DrawText("CURRENT OBJECTIVE", 20, 393, 16, YELLOW);
+    DrawText(objective, 20, 416, 18, WHITE);
+}
+
 void Level2::shutdown() {
     delete mGameState.player;
     mGameState.player = nullptr;

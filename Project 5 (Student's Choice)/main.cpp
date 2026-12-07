@@ -415,7 +415,9 @@ void renderGameplay() {
         level1->renderFoodHUD();
         level1->renderObjectiveHUD();
     } else if (gCurrentScene == gLevels.at(LEVEL2)) {
-        static_cast<Level2 *>(gCurrentScene)->renderHidingBar();
+        Level2 *level2 = static_cast<Level2 *>(gCurrentScene);
+        level2->renderHidingBar();
+        level2->renderObjectiveHUD();
     } else if (gCurrentScene == gLevels.at(LEVEL3)) {
         Level3 *level3 = static_cast<Level3 *>(gCurrentScene);
         level3->renderHearts();

@@ -394,12 +394,12 @@ void Level1::initialise() {
             }
 
             // Drink refrigerators
-            else if (row >= 4 && row <= 10 && col >= 41 && col <= 51) {
+            else if (row >= 4 && row <= 9 && col >= 41 && col <= 51) {
                 mSupermarketData[row * STORE_COLUMNS + col] = 1;
             }
 
             // Meat refrigerator
-            else if (row >= 7 && row <= 10 && col >= 51 && col <= 62) {
+            else if (row >= 7 && row <= 9 && col >= 51 && col <= 62) {
                 mSupermarketData[row * STORE_COLUMNS + col] = 1;
             }
 

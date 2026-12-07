@@ -90,6 +90,7 @@ public:
     bool isNearExit();
     void exitMall();
     void renderHidingBar();
+    void renderObjectiveHUD();
 
     bool isHiding() const {
         return mIsHiding;

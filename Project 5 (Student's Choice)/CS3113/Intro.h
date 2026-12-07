@@ -1,5 +1,5 @@
-#ifndef Intro_H
-#define Intro_H
+#ifndef INTRO_H
+#define INTRO_H
 
 #include "Scene.h"
 
@@ -27,4 +27,4 @@ public:
     void advanceNarration();
 };
 
-#endif // Intro_H
+#endif // INTRO_H

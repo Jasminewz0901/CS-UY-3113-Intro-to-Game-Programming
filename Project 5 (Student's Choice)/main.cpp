@@ -130,7 +130,7 @@ void processInput() {
     // Menu screen controls
     if (gCurrentScene == gLevels.at(MENU)) {
         if (IsKeyPressed(KEY_ENTER)) {
-            switchToScene(gLevels.at(LEVEL1));
+            switchToScene(gLevels.at(INSTRUCTIONS));
             gTimeAccumulator = 0.0f;
         }
 
